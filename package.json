@@ -9,16 +9,16 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "i18next": "^27.2.9",
+    "i18next": "^27.2.16",
     "qrcode": "^1.5.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-i18next": "^18.0.3"
+    "react-i18next": "^18.0.4"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.5",
     "@vitejs/plugin-react": "^5.2.0",
-    "postcss": "^8.5.33",
+    "postcss": "^8.5.35",
     "tailwindcss": "^4.3.4",
     "vite": "^7.3.8"
   },
